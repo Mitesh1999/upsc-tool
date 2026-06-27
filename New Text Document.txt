@@ -1,0 +1,8 @@
+{
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/gemini", "destination": "/api/gemini.js" },
+    { "source": "/api/tavily", "destination": "/api/tavily.js" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
